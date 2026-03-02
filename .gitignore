@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+sign_model.h5
+scaler.pkl
+label_encoder.pkl
+dataset/data.csv
+test_app.py
+*.ps1
